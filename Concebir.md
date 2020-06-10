@@ -21,7 +21,7 @@ Usuario: serían los estudiantes, son los que van a utilizar nuestro producto co
 Administradores:  en esta fase podemos encontrar a los profesores que manejas la votación en la institución, principalmente a los profesores de sociales y filosofía 
 Competencia:  seria la plataforma del master2000, nos diferencia que nos enfocamos en la institución educativa Francisco Antonino Zea                                                                                                                                                                                                                                                Instituciones: Francisco Antonio Zea
 
-# Mision 
+# Misión 
 
 Facilitar al estudiante realizar su voto más fácil y actualizar noticias institucionales.
 
