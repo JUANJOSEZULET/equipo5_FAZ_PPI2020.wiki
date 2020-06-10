@@ -16,7 +16,7 @@ Anyuri Julieth Bernal Buitrago
 # declaracion de la situacion de problema 
 <p> Para los estudiantes de la institución educativa en el momento de tomar una decisión para escoger a sus candidatos, se necesitará un método más fácil para que realicen su voto y puedan darse cuenta de cómo van los resultados en el momento exacto.  </p>
 
-# identificación de los intereses
+# identificación de los interesados
 Usuario: serían los estudiantes, son los que van a utilizar nuestro producto con el fin de tener una mayor efectividad a la hora de votar. 
 Administradores:  en esta fase podemos encontrar a los profesores que manejas la votación en la institución, principalmente a los profesores de sociales y filosofía 
 Competencia:  seria la plataforma del master2000, nos diferencia que nos enfocamos en la institución educativa Francisco Antonino Zea                                                                                                                                                                                                                                                Instituciones: Francisco Antonio Zea
