@@ -1,4 +1,4 @@
-#ZEAPP 
+# ZEAPP
 ## Resumen 
 Desarrollar una aplicación móvil, que facilite a los estudiantes de la institución
 Educativa Francisco Antonio Zea, realizar su voto más ágil, teniendo reporte de las
@@ -21,7 +21,11 @@ Usuario: serían los estudiantes, son los que van a utilizar nuestro producto co
 Administradores:  en esta fase podemos encontrar a los profesores que manejas la votación en la institución, principalmente a los profesores de sociales y filosofía 
 Competencia:  seria la plataforma del master2000, nos diferencia que nos enfocamos en la institución educativa Francisco Antonino Zea                                                                                                                                                                                                                                                Instituciones: Francisco Antonio Zea
 
-# 
+# Mision 
+
+Facilitar al estudiante realizar su voto más fácil y actualizar noticias institucionales.
+
+Zeapp es una aplicación para los estudiantes de la Institución educativa Francisco Antonio Zea. Ésta permite realizar su voto más eficaz y ayuda a los estudiantes a estar más actualizados sobre las novedades que sucedan en la institución
 
 
 # Visión del producto 
