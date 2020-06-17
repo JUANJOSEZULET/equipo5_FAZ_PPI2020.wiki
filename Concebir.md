@@ -1,14 +1,5 @@
 # ZEAPP
-## Resumen 
-Desarrollar una aplicación móvil, que facilite a los estudiantes de la institución
-Educativa Francisco Antonio Zea, realizar su voto más ágil, teniendo reporte de las
-votaciones y notificando quien fue el ganador.
 
-# Autores 
-*  María Camila Ortiz Herrera
-*  Juan José Zuleta Upegui
-*  Daniela Escobar Arboleda
-*  Anyuri Julieth Bernal Buitrago
 
 # Diagrama de espina de pescado![diagrama de espina de pescado](https://lh3.googleusercontent.com/pw/ACtC-3f4k3zInpCLIaXI4UccCfDwvZKDoDZ-w9W-i87oeLEUm0sZVSpegGUCTCPmW059QfwPUQlAEzaNU88LyxX06fbILgqHUnLsy0Tr6gRsOLduabOqDEP5CLeCMyAQcBcDnmZXbmhK3x6eQj6QrCA24kHJvA=w792-h552-no?authuser=0)
 
