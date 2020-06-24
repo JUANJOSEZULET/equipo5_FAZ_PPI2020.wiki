@@ -1,8 +1,7 @@
 # ZEAPP
 
 
-# Diagrama de espina de pescado![diagrama de espina de pescado]https://photos.google.com/u/2/photo/AF1QipPdwdo2WDQLlBB6GMWWiJndq4t3L18MTd0Iwwla
-
+# Diagrama de espina de pescado![diagrama de espina de pescado](https://photos.google.com/u/2/photo/AF1QipPdwdo2WDQLlBB6GMWWiJndq4t3L18MTd0Iwwla)
 
 # Declaracion de la situación de problema 
 <p> Para los estudiantes de la institución educativa en el momento de tomar una decisión para escoger a sus candidatos, se necesitará un método más fácil para que realicen su voto y puedan darse cuenta de cómo van los resultados en el momento exacto.  </p>
