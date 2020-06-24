@@ -1,7 +1,7 @@
 # ZEAPP
 
 
-# Diagrama de espina de pescado![diagrama de espina de pescado](https://lh3.googleusercontent.com/pw/ACtC-3f4k3zInpCLIaXI4UccCfDwvZKDoDZ-w9W-i87oeLEUm0sZVSpegGUCTCPmW059QfwPUQlAEzaNU88LyxX06fbILgqHUnLsy0Tr6gRsOLduabOqDEP5CLeCMyAQcBcDnmZXbmhK3x6eQj6QrCA24kHJvA=w792-h552-no?authuser=0)
+# Diagrama de espina de pescado![diagrama de espina de pescado]https://photos.google.com/u/2/photo/AF1QipPdwdo2WDQLlBB6GMWWiJndq4t3L18MTd0Iwwla
 
 
 # Declaracion de la situación de problema 
