@@ -54,7 +54,6 @@ Es un proyecto para la institución Educativa Francisco Antonio Zea que tiene co
 -Mejorar el ambiente y hacerlo más interesante.
 </td>
   </tr>
-</table>
 <tr>
     <td>Características</td>
     <td>
@@ -62,10 +61,9 @@ Es un proyecto para la institución Educativa Francisco Antonio Zea que tiene co
 -Hacer que los estudiantes tengan una forma más fácil para realizar este tipo de eventos.
 -Crear una forma más rápida y creativa para los estudiantes y docente.
 -Permitir que los estudiantes tengan ingreso a la información dada. 
-
 </td>
   </tr>
-</table>
+
 <tr>
     <td>Beneficios</td>
     <td>
