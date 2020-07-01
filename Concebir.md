@@ -34,40 +34,16 @@ Es un proyecto para la institución Educativa Francisco Antonio Zea que tiene co
 
 # Tablero visión del producto
 
-<table>
-  <tr>
-    <td>Interesados</td>
-    <td>
-•Profesores
-•Estudiantes
-•El rector
-•La coordinadora
-</td>
-  </tr>
- <tr>
-    <td>Necesidades</td>
-    <td>
--Facilitar y crear una aplicación para hacer un voto más fácil.
--Tener una buena información sobre la institución.
--Mejorar el ambiente y hacerlo más interesante.
-</td>
-  </tr>
+<table class="egt"> 
+<tr> 
+th> Interesados </th>
+ <th> Necesidades </th> 
+<th> Características </th> 
+<th> Beneficios </th> 
+</trr> 
 <tr>
-    <td>Características</td>
-    <td>
--Permite que los estudiantes puedan hacer su voto más ágil.
--Hacer que los estudiantes tengan una forma más fácil para realizar este tipo de eventos.
--Crear una forma más rápida y creativa para los estudiantes y docente.
--Permitir que los estudiantes tengan ingreso a la información dada. 
-</td>
-  </tr>
+<td> Profesores </td> 
+<td> Estudiantes</td> 
+<td> El rector</td> 
+<td> La coordinadora</td> 
 
-<tr>
-    <td>Beneficios</td>
-    <td>
--Brindar otra forma u otro método para realizar el voto más ligero.
--Motivar a los estudiantes para que vean a través de esta aplicación más divertida y fácil. 
--Ayudar a que los estudiantes y docentes sepan lo que está pasando en la institución.
-
-</td>
-  </tr>
