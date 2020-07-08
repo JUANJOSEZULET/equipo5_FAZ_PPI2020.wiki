@@ -6,14 +6,8 @@
 ![diagrama de espina de pescado](https://i.imgur.com/z8oKgKX.png)
 
 # Declaracion de la situación de problema 
-<p> A los estudiantes de ambas jornadas, al momento de tomar una decisión
-para escoger a sus candidatos al gobierno escolar se les dificulta permanecer en la
-institución educativa hasta que los votos sean revelados por los docentes ya que no hay
-un proceso de las votaciones en tiempo real.
-Los estudiantes a pesar de tener variedades de redes sociales, no están actualizados
-sobre las noticias y no saben que sucede alrededor de la institución como: El gobierno
-escolar, la media técnica e incluso las reuniones o conferencias que se realizan para el
-mejoramiento de la institución. </p>
+<p> Las votaciones al gobierno escolar en la institución educativa Francisco Antonio Zea a veces tienen pérdida al momento de consolidar los votos
+y los estudiantes no están al tanto de lo que ocurre en la institución. El método existente para realizar los votos, produce a veces la pérdida de los mismos, tampoco existe plataforma alguna para mantener informados a los estudiantes de las noticias institucionales. Esto hace que los estudiantes demoren más del tiempo requerido en la jornada de votación y que los estudiantes estén muy poco actualizados sobre las novedades institucionales. </p>
 
 # Identificación de los interesados
 ### Usuario:<p> Los estudiantes, son los que van a utilizar nuestro producto con el fin de tener una mayor efectividad a la hora de votar. </p>
