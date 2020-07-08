@@ -3,7 +3,7 @@
 
 # Diagrama de espina de pescado
 
-![diagrama de espina de pescado](![j](https://i.imgur.com/z8oKgKX.png))
+![diagrama de espina de pescado](https://i.imgur.com/z8oKgKX.png)
 
 # Declaracion de la situación de problema 
 <p> A los estudiantes de ambas jornadas, al momento de tomar una decisión
