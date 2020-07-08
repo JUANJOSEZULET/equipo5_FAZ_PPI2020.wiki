@@ -3,7 +3,7 @@
 
 # Diagrama de espina de pescado
 
-![diagrama de espina de pescado](https://lh3.googleusercontent.com/W8sxiPOOkYkDlffZdzEufcmbAmp0I0T8V00YNB4xC1J7PPda7lDnjDT-ZYhAxdEUK22sZ-qWyeidCTONzxt_kfoIWaYqOtLJmMIdR0rI8g8IKZhjvSO8Jfz2ruJLmo6JxadaqfeRLRbw_85gcocLspTj5qQNOjuOc44WK9XkScoS0KgOP6oDzC2nWONfJk-TETktYabfTBAMQXGn_6hXp2fsPFGDWjZ5ifS1ARnSfNi8Yk20oNeChvMInHZKcarjn3kqEnXe0KGVcyjh7eCyK0RAm0k-XwTJ9b75de6FlB31wVuX5cPNtFovv5aeAumJzQ8MIJ8DYvBKDQgejPLtf_CbTAgkkcDZczrX8pRivkE0vJYph9Ss16SNRtf8ZF3JMUACRdgPc1L5YBa8BePKj7DKDP16Kdsy3cyeSyQrZk-WjDvPEh6tVv9ArkHbsda0Zyj5D2ln6qBRfs0sOsG9r0nZKUrTFbSIlsUqVcOug2G7EBIpCImQS9onlnWTn3IiQEpZQgKuV4pTuCMB9ULp0eouN6Z_9Jf-Hr8rNgD4KJOynOIRGk-oPElVM5thojCEvp0LfQbUIGHbeK_83BvLJuIlQmyP14z8WaNYkISIe1B-RqIs31zvKTahe2vTpO11fIg_yfzWf7owmspr2C8Zpr_Zadq2hmP1CE2LG-bXBeBOZBOksmwLEQ=w551-h374-no?authuser=1)
+![diagrama de espina de pescado](![j](https://i.imgur.com/z8oKgKX.png))
 
 # Declaracion de la situación de problema 
 <p> A los estudiantes de ambas jornadas, al momento de tomar una decisión
