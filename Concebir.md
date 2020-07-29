@@ -68,5 +68,5 @@ Es un proyecto para la institución Educativa Francisco Antonio Zea que tiene co
 
 # Validación de Usuarios
 
-![](https://ibb.co/vkYRjxG)
+![](https://i.ibb.co/Xt8MCZg/validaciones.png)
 
