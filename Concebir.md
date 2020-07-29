@@ -66,4 +66,5 @@ Es un proyecto para la institución Educativa Francisco Antonio Zea que tiene co
 </td>
   </tr>
 
+# Validación de usuarios![](validaciones)
 
