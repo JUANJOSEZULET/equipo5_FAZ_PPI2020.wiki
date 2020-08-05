@@ -9,8 +9,7 @@ votos realizados para llevar un porcentaje del ganador.
 poder tener su identificación.
  Como usuario registrado deseo disponer de la sección de noticias institucionales.
 
-# 2. Describir cada uno de los criterios de aceptación para las historias de usuario
-# especificadas en el punto 1.
+# 2. Describir cada uno de los criterios de aceptación para las historias de usuario especificadas en el punto 1.
 a) Como usuario deseo votar para ejercer mi derecho al voto.
  Voto registrado exitosamente
  Quedará registrado en la plataforma cuando hayas votado (solo una vez).
