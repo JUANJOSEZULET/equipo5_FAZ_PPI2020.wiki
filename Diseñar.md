@@ -64,3 +64,6 @@ Dado que el usuario no sea de la institución entonces no lo dejara ingresar
 Mostrar las noticias institucionales actualizadas.
 Dado que haya varias noticias, entonces cuando el usuario ingrese, aparecerá
 la más reciente.
+<br></br>
+
+# [Mapa de historia de usuario ](https://ibb.co/k2dj46z)
