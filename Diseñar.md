@@ -1,4 +1,8 @@
-# Histotria de usuario 
+# Prototipo sucio 
+![](https://ibb.co/DWXgSz4)
+
+
+# Historia de usuario 
 
 # 1. Especificar 5 historias de usuario.
  Como usuario deseo votar para ejercer mi derecho al voto.
@@ -18,7 +22,7 @@ Como usuario deseo votar para ejercer mi derecho al voto.
 Como usuario deseo que la aplicación me permita ver o analizar la cantidad de
 votos realizados para llevar un porcentaje del ganador
  Llevar la cuenta de votos para analizar su resultado.
- Se mostraran graficas de los resultados al final.
+ Se mostraran gráficas de los resultados al final.
 # c) 
 Como usuario deseo poder ver los candidatos para así saber cuál escoger.
  Mostrar una pequeña descripción de cada candidato toda la campaña.
