@@ -1,16 +1,16 @@
 # Histotria de usuario 
 
 # 1. Especificar 5 historias de usuario.
- ### Como usuario deseo votar para ejercer mi derecho al voto.
- ### Como usuario deseo que la aplicación me permita ver o analizar la cantidad de
+ Como usuario deseo votar para ejercer mi derecho al voto.
+ Como usuario deseo que la aplicación me permita ver o analizar la cantidad de
 votos realizados para llevar un porcentaje del ganador.
- ### Como usuario deseo poder ver los candidatos para saber así cual escoger.
- ### Como administrador deseo que el cliente pueda registrarse exitosamente para
+ Como usuario deseo poder ver los candidatos para saber así cual escoger.
+ Como administrador deseo que el cliente pueda registrarse exitosamente para
 poder tener su identificación.
- ### Como usuario registrado deseo disponer de la sección de noticias institucionales.
+ Como usuario registrado deseo disponer de la sección de noticias institucionales.
 
 # 2. Describir cada uno de los criterios de aceptación para las historias de usuario
-especificadas en el punto 1.
+# especificadas en el punto 1.
 a) Como usuario deseo votar para ejercer mi derecho al voto.
  Voto registrado exitosamente
  Quedará registrado en la plataforma cuando hayas votado (solo una vez).
