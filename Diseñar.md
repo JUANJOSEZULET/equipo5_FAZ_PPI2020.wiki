@@ -68,4 +68,4 @@ la más reciente.
 
 # [Mapa de historia de usuario ](https://ibb.co/k2dj46z)
 <br></br>
-[Prototipo de alta fidelidad ](https://www.figma.com/proto/dshjaOWYisTGMaCfDijeXs/Untitled-(Copy)?node-id=82%3A631&scaling=scale-down)
+# [Prototipo de alta fidelidad ](https://www.figma.com/proto/dshjaOWYisTGMaCfDijeXs/Untitled-(Copy)?node-id=82%3A631&scaling=scale-down)
