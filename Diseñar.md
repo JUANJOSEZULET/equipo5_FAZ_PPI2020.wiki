@@ -66,4 +66,4 @@ Dado que haya varias noticias, entonces cuando el usuario ingrese, aparecerá
 la más reciente.
 <br></br>
 
-# [Mapa de historia de usuario ](https://ibb.co/k2dj46z)
+# [Mapa de historia de usuario ](https://ibb.co/k2dj46z.png)
