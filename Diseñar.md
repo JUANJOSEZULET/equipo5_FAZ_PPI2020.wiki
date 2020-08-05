@@ -1,5 +1,5 @@
 # Prototipo sucio 
-![](https://ibb.co/DWXgSz4)
+(https://ibb.co/DWXgSz4)
 
 
 # Historia de usuario 
