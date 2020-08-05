@@ -1,5 +1,6 @@
 # Prototipo sucio 
-![Inicio ](https://ibb.co/m4JrYf1)
+[Inicio ](https://ibb.co/m4JrYf1)
+[Registro ](https://ibb.co/BjQDyqW)
 
 
 # Historia de usuario 
