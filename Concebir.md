@@ -1,5 +1,7 @@
 # ZEAPP
 
+# Visión del producto 
+Es un proyecto para la institución Educativa Francisco Antonio Zea que tiene como requisito hacer el voto de los alumnos más facíl y permite acceder a las noticias de esta, se llama ZEAPP y es un aplicativo móvil que permitira realizar el voto escolar online mostrando resultados finales y los estudiantes podrán conocer las noticias de la institución educativa. A diferencia del Máster 2000 nuestro producto se enfocará en solo una institución.
 
 # Diagrama de espina de pescado
 
