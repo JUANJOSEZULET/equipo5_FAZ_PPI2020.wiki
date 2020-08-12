@@ -1,8 +1,5 @@
 # ZEAPP
 
-# Visión del producto 
-Es un proyecto para la institución Educativa Francisco Antonio Zea que tiene como requisito hacer el voto de los alumnos más facíl y permite acceder a las noticias de esta, se llama ZEAPP y es un aplicativo móvil que permitira realizar el voto escolar online mostrando resultados finales y los estudiantes podrán conocer las noticias de la institución educativa. A diferencia del Máster 2000 nuestro producto se enfocará en solo una institución.
-
 # Diagrama de espina de pescado
 
 ![diagrama de espina de pescado](https://i.imgur.com/z8oKgKX.png)
@@ -19,17 +16,8 @@ y los estudiantes no están al tanto de lo que ocurre en la institución. El mé
 ### Competencia: <p>Plataforma master2000, nos diferencia que nos enfocamos en la institución educativa Francisco Antonino Zea                                                                                                                                                                                                                                                
 ### Instituciones: <p>Francisco Antonio Zea</p>
 
-# Misión 
-
-Facilitar a la institución consolidar los votos de los estudiantes y la actualización de las noticias institucionales.
-
-Zeapp es una aplicación que va dirigida a los estudiantes de la Institución educativa Francisco Antonio Zea. Ésta permite consolidar los votos escolares con más eficacia y es un apoyo para los estudiantes al estar más actualizados sobre las novedades que sucedan en la institución.
-
-# Validación de Usuarios
-
-![](https://i.ibb.co/Xt8MCZg/validaciones.png) 
-
-# Tablero visión del producto
+# Visión del producto 
+Es un proyecto para la institución Educativa Francisco Antonio Zea que tiene como requisito hacer el voto de los alumnos más facíl y permite acceder a las noticias de esta, se llama ZEAPP y es un aplicativo móvil que permitira realizar el voto escolar online mostrando resultados finales y los estudiantes podrán conocer las noticias de la institución educativa. A diferencia del Máster 2000 nuestro producto se enfocará en solo una institución.
 
 <table>
   <tr>
@@ -70,4 +58,15 @@ Zeapp es una aplicación que va dirigida a los estudiantes de la Institución ed
   </tr>
 
 
+# Misión 
+
+Facilitar a la institución consolidar los votos de los estudiantes y la actualización de las noticias institucionales.
+
+Zeapp es una aplicación que va dirigida a los estudiantes de la Institución educativa Francisco Antonio Zea. Ésta permite consolidar los votos escolares con más eficacia y es un apoyo para los estudiantes al estar más actualizados sobre las novedades que sucedan en la institución.
+
+# Validación de Usuarios
+
+![](https://i.ibb.co/Xt8MCZg/validaciones.png) 
+
+# Tablero visión del producto
 
