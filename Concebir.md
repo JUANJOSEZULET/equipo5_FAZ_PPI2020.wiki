@@ -47,14 +47,12 @@ Es un proyecto para la institución Educativa Francisco Antonio Zea que tiene co
 -Permitir que los estudiantes tengan ingreso a la información dada. 
 </td>
   </tr>
-
 <tr>
     <td>Beneficios</td>
     <td>
 -Brindar otra forma u otro método para realizar el voto más ligero.
 -Motivar a los estudiantes para que vean a través de esta aplicación más divertida y fácil. 
 -Ayudar a que los estudiantes y docentes sepan lo que está pasando en la institución.
-
 </td>
   </tr>
 
