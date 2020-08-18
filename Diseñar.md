@@ -1,10 +1,5 @@
 # Prototipo sucio 
-# [Inicio ](https://ibb.co/m4JrYf1)
-# [Registro ](https://ibb.co/BjQDyqW)
-# [Menu](https://ibb.co/v1MhCBs)
-# [Voto](https://ibb.co/L84Hbgb)
-# [Noticias](https://ibb.co/9rLNCYJ)
-# [Deporte](https://ibb.co/18hw9m6)
+C:\Users\Usuario\Downloads\Image 1.png
 
 
 <br></br>
