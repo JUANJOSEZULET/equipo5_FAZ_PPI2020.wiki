@@ -64,6 +64,6 @@ Dado que haya varias noticias, entonces cuando el usuario ingrese, aparecerá
 la más reciente.
 <br></br>
 
-# [Mapa de historia de usuario ](https://ibb.co/k2dj46z)
+![Mapa de historia de usuario ](https://i.ibb.co/r2WYxfq/mapa-de-historia-de-usuarioimg.png)
 <br></br>
 # [Prototipo de alta fidelidad ](https://www.figma.com/proto/dshjaOWYisTGMaCfDijeXs/Untitled-(Copy)?node-id=82%3A631&scaling=scale-down)
