@@ -26,8 +26,7 @@
 ## Como usuario deseo poder ver los candidatos para así saber cuál escoger.
 ### * Seleccionar candidato para ver su descripción
 # d) 
-## Como secretaria de la institución deseo que el usuario se pueda registrar
-exitosamente para poder tener su identificación.
+## Como secretaria de la institución deseo que el usuario se pueda registrar exitosamente para poder tener su identificación.
  ### * Verificar que el estudiante esté matriculado en la institución.
 # e) 
 ## Como usuario registrado deseo disponer de la sección de noticias institucionales.
