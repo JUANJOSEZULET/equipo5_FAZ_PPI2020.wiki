@@ -1,6 +1,4 @@
-# 
-***
-Prototipo sucio
+# *** Prototipo sucio
 # Inicio ![Inicio ](https://i.ibb.co/9tp6GGm/INICIO-1-1.png)
 # Menu ![Menu](https://i.ibb.co/9w33RKL/ENTRADA-3.png)
 # Votaciones ![Votacion](https://i.ibb.co/dLsFF7y/VOTACION-2.png)
