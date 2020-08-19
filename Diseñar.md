@@ -1,9 +1,9 @@
 # Prototipo sucio 
-![Inicio ](https://i.ibb.co/9tp6GGm/INICIO-1-1.png)
-![Menu](https://i.ibb.co/9w33RKL/ENTRADA-3.png)
-![Votacion](https://i.ibb.co/dLsFF7y/VOTACION-2.png)
-![Noticias](https://i.ibb.co/vj0HzLZ/NOTICIAS-2.png)
-![Deporte](https://i.ibb.co/M89Wbv5/DEPORTE-2.png)
+# Inicio ![Inicio ](https://i.ibb.co/9tp6GGm/INICIO-1-1.png)
+# Menu ![Menu](https://i.ibb.co/9w33RKL/ENTRADA-3.png)
+# Votaciones ![Votacion](https://i.ibb.co/dLsFF7y/VOTACION-2.png)
+# Noticias![Noticias](https://i.ibb.co/vj0HzLZ/NOTICIAS-2.png)
+# Deporte ![Deporte](https://i.ibb.co/M89Wbv5/DEPORTE-2.png)
 
 <br></br>
 # Historia de usuario 
@@ -63,7 +63,7 @@ Mostrar las noticias institucionales actualizadas.
 Dado que haya varias noticias, entonces cuando el usuario ingrese, aparecerá
 la más reciente.
 <br></br>
-
+# Mapa de historia de usuario 
 ![Mapa de historia de usuario ](https://i.ibb.co/r2WYxfq/mapa-de-historia-de-usuarioimg.png)
 <br></br>
 # [Prototipo de alta fidelidad ](https://www.figma.com/proto/dshjaOWYisTGMaCfDijeXs/Untitled-(Copy)?node-id=82%3A631&scaling=scale-down)
