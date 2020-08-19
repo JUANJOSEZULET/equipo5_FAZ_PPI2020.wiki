@@ -64,6 +64,6 @@ Dado que haya varias noticias, entonces cuando el usuario ingrese, aparecerá
 la más reciente.
 <br></br>
 # Mapa de historia de usuario 
-![Mapa de historia de usuario ](https://i.ibb.co/s2vF3BH/Whats-App-Image-2020-08-18-at-9-55-12-PM.jpg)
+![Mapa de historia de usuario ](https://i.ibb.co/5Y57m9k/mapa-de-historia-de-usuario.jpg)
 <br></br>
 # [Prototipo de alta fidelidad ](https://www.figma.com/proto/dshjaOWYisTGMaCfDijeXs/Untitled-(Copy)?node-id=82%3A631&scaling=scale-down)
