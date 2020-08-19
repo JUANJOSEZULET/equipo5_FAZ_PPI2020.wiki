@@ -44,12 +44,10 @@
 seleccionará un candidato y podrá leer su descripción.
 # d. 
 ## Verificar que el estudiante esté matriculado en la institución.
-### * Dado que el usuario desee registrarse, entonces verificar que
-continúe en la institución y así tener un registro exitoso.
+### * Dado que el usuario desee registrarse, entonces verificar que continúe en la institución y así tener un registro exitoso.
 # e. 
 ## Seleccionar menú y elegir el campo de noticias
-### * Dado que el usuario desee interactuar un poco más con el aplicativo,
-entonces podrá disponer del menú y así seleccionar el campo de
+### * Dado que el usuario desee interactuar un poco más con el aplicativo,entonces podrá disponer del menú y así seleccionar el campo de
 noticias.
 <br></br>
 # Mapa de historia de usuario 
