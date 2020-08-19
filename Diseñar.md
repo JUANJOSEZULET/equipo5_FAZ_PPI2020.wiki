@@ -40,15 +40,13 @@
 ### * Dado que el usuario haya ejercido su voto, entonces procederá a validarlo y podrá disponer de las gráficas al final de la votación.
 # c.
 ## Seleccionar candidato para ver su descripción
-### * Dado que el usuario desee analizar los candidatos, entonces
-seleccionará un candidato y podrá leer su descripción.
+### * Dado que el usuario desee analizar los candidatos, entonces seleccionará un candidato y podrá leer su descripción.
 # d. 
 ## Verificar que el estudiante esté matriculado en la institución.
 ### * Dado que el usuario desee registrarse, entonces verificar que continúe en la institución y así tener un registro exitoso.
 # e. 
 ## Seleccionar menú y elegir el campo de noticias
-### * Dado que el usuario desee interactuar un poco más con el aplicativo,entonces podrá disponer del menú y así seleccionar el campo de
-noticias.
+### * Dado que el usuario desee interactuar un poco más con el aplicativo,entonces podrá disponer del menú y así seleccionar el campo de noticias.
 <br></br>
 # Mapa de historia de usuario 
 ![Mapa de historia de usuario ](https://i.ibb.co/5Y57m9k/mapa-de-historia-de-usuario.jpg)
