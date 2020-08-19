@@ -37,8 +37,7 @@
 ### *Dado que el usuario ya esté registrado, entonces procederá al campo de votación y diligenciará su voto. 
 # b.
 ## Verificar que su voto haya sido registrado correctamente
-### * Dado que el usuario haya ejercido su voto, entonces procederá a
-validarlo y podrá disponer de las gráficas al final de la votación.
+### * Dado que el usuario haya ejercido su voto, entonces procederá a validarlo y podrá disponer de las gráficas al final de la votación.
 # c.
 ## Seleccionar candidato para ver su descripción
 ### * Dado que el usuario desee analizar los candidatos, entonces
