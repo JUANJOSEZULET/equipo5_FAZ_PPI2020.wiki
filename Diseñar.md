@@ -1,5 +1,5 @@
 # Prototipo sucio 
-![](C:\Users\Usuario\Downloads\Image 1.png)
+
 
 
 <br></br>
