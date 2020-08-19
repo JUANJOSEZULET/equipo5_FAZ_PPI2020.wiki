@@ -9,59 +9,50 @@
 # Historia de usuario 
 
 # 1. Especificar 5 historias de usuario.
- Como usuario deseo votar para ejercer mi derecho al voto.
- Como usuario deseo que la aplicación me permita ver o analizar la cantidad de
-votos realizados para llevar un porcentaje del ganador.
- Como usuario deseo poder ver los candidatos para saber así cual escoger.
- Como administrador deseo que el cliente pueda registrarse exitosamente para
-poder tener su identificación.
- Como usuario registrado deseo disponer de la sección de noticias institucionales.
+ ### Como usuario deseo votar para ejercer mi derecho al voto.
+ ### Como usuario deseo que la aplicación me permita ver o analizar la cantidad de votos realizados para llevar un porcentaje del ganador.
+###  Como usuario deseo poder ver los candidatos para saber así cual escoger.
+ ### Como administrador deseo que el cliente pueda registrarse exitosamente para poder tener su identificación.
+ ### Como usuario registrado deseo disponer de la sección de noticias institucionales.
 
 # 2. Describir cada uno de los criterios de aceptación para las historias de usuario especificadas en el punto 1.
 # a) 
-Como usuario deseo votar para ejercer mi derecho al voto.
- Voto registrado exitosamente
- Quedará registrado en la plataforma cuando hayas votado (solo una vez).
+## Como usuario deseo votar para ejercer mi derecho al voto.
+ ### * Usuario identificado con el correo institucional, registro exitoso.
 # b) 
-Como usuario deseo que la aplicación me permita ver o analizar la cantidad de
-votos realizados para llevar un porcentaje del ganador
- Llevar la cuenta de votos para analizar su resultado.
- Se mostraran gráficas de los resultados al final.
+## Como usuario deseo que la aplicación me permita ver y analizar los resultados de las votaciones para así saber quién fue el elegido del año escolar.
+###  * Verificar que su voto haya sido registrado correctamente
 # c) 
-Como usuario deseo poder ver los candidatos para así saber cuál escoger.
- Mostrar una pequeña descripción de cada candidato toda la campaña.
- Mostrar el tarjetón del candidato.
+## Como usuario deseo poder ver los candidatos para así saber cuál escoger.
+### * Seleccionar candidato para ver su descripción
 # d) 
-Como administrador deseo que el cliente pueda registrarse exitosamente para
-poder tener su identificación.
- Ha sido registrado exitosamente.
- Su contraseña o correo es incorrecto. Inténtalo de nuevo.
+## Como secretaria de la institución deseo que el usuario se pueda registrar
+exitosamente para poder tener su identificación.
+ ### * Verificar que el estudiante esté matriculado en la institución.
 # e) 
-Como usuario registrado deseo disponer de la sección de noticias institucionales.
- Mostrar las noticias institucionales actualizadas.
- Mostrar datos curiosos sobre la institución.
-
+## Como usuario registrado deseo disponer de la sección de noticias institucionales.
+### * Seleccionar menú y elegir el campo de noticias
 # 3. Documentar las pruebas de aceptación para 5 criterios de aceptación.
 # a. 
-Voto registrado exitosamente
-Dado que se puede votar solo una vez y el voto es registrado, entonces se
-deshabilitará la opción de votar nuevamente.
+## Usuario identificado con el correo institucional, registro exitoso.
+### *Dado que el usuario ya esté registrado, entonces procederá al campo de votación y diligenciará su voto. 
 # b.
-Llevar a cabo gráficas para facilitar el análisis de los votos.
-Ya que haya elegido su candidato y su voto fue registrado, entonces podrá
-mostrarse el porcentaje de votaciones.
+## Verificar que su voto haya sido registrado correctamente
+### * Dado que el usuario haya ejercido su voto, entonces procederá a
+validarlo y podrá disponer de las gráficas al final de la votación.
 # c.
-Se muestran las propuestas de cada candidato desde el inicio hasta el final
-de la campaña de elección.
-Dado que el usuario desee ver las propuestas de los candidatos en cualquier
-momento antes de las elecciones, podrá ingresar a leer cada una.
+## Seleccionar candidato para ver su descripción
+### * Dado que el usuario desee analizar los candidatos, entonces
+seleccionará un candidato y podrá leer su descripción.
 # d. 
-Su contraseña o correo es incorrecto. Inténtalo de nuevo.
-Dado que el usuario no sea de la institución entonces no lo dejara ingresar
+## Verificar que el estudiante esté matriculado en la institución.
+### * Dado que el usuario desee registrarse, entonces verificar que
+continúe en la institución y así tener un registro exitoso.
 # e. 
-Mostrar las noticias institucionales actualizadas.
-Dado que haya varias noticias, entonces cuando el usuario ingrese, aparecerá
-la más reciente.
+## Seleccionar menú y elegir el campo de noticias
+### * Dado que el usuario desee interactuar un poco más con el aplicativo,
+entonces podrá disponer del menú y así seleccionar el campo de
+noticias.
 <br></br>
 # Mapa de historia de usuario 
 ![Mapa de historia de usuario ](https://i.ibb.co/5Y57m9k/mapa-de-historia-de-usuario.jpg)
