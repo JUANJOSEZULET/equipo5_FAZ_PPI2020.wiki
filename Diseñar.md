@@ -48,6 +48,9 @@
 ## Seleccionar menú y elegir el campo de noticias
 ### * Dado que el usuario desee interactuar un poco más con el aplicativo,entonces podrá disponer del menú y así seleccionar el campo de noticias.
 <br></br>
+# Cuadro de objetos 
+![cuadro objetos ](https://i.ibb.co/fGGygBz/image.png)
+<br></br>
 # Validación
 ![validacion](https://i.ibb.co/Xt8MCZg/validaciones.png) 
 <br></br>
