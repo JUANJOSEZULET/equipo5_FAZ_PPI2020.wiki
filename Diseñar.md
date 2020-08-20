@@ -49,8 +49,8 @@
 ### * Dado que el usuario desee interactuar un poco más con el aplicativo,entonces podrá disponer del menú y así seleccionar el campo de noticias.
 <br></br>
 # Flujo de tareas
-![Flujo de tareas](https://i.ibb.co/xzB1Bsp/flujodetareas.jpg)
+![Flujo de tareas](https://i.ibb.co/8rxfp6r/flujodetareas.jpg)
 # Mapa de historia de usuario 
-![Mapa de historia de usuario ](https://i.ibb.co/8rxfp6r/flujodetareas.jpg)
+![Mapa de historia de usuario ]()
 <br></br>
 # [Prototipo de alta fidelidad ](https://www.figma.com/proto/dshjaOWYisTGMaCfDijeXs/Untitled-(Copy)?node-id=82%3A631&scaling=scale-down)
