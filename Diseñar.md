@@ -51,6 +51,6 @@
 # Flujo de tareas
 ![Flujo de tareas](https://i.ibb.co/xzB1Bsp/flujodetareas.jpg)
 # Mapa de historia de usuario 
-![Mapa de historia de usuario ](https://i.ibb.co/5Y57m9k/mapa-de-historia-de-usuario.jpg)
+![Mapa de historia de usuario ](https://i.ibb.co/8rxfp6r/flujodetareas.jpg)
 <br></br>
 # [Prototipo de alta fidelidad ](https://www.figma.com/proto/dshjaOWYisTGMaCfDijeXs/Untitled-(Copy)?node-id=82%3A631&scaling=scale-down)
