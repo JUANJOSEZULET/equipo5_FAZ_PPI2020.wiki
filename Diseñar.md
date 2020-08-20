@@ -48,8 +48,12 @@
 ## Seleccionar menú y elegir el campo de noticias
 ### * Dado que el usuario desee interactuar un poco más con el aplicativo,entonces podrá disponer del menú y así seleccionar el campo de noticias.
 <br></br>
+# Validación
+![validacion](https://i.ibb.co/Xt8MCZg/validaciones.png) 
+<br></br>
 # Flujo de tareas
 ![Flujo de tareas](https://i.ibb.co/8rxfp6r/flujodetareas.jpg)
+<br></br>
 # Mapa de historia de usuario 
 ![Mapa de historia de usuario ](https://i.ibb.co/P5PCRLz/mapa-de-historia-de-usuario.jpg)
 <br></br>
