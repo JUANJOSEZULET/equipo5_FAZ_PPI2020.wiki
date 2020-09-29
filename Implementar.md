@@ -1,1 +1,1 @@
-# Modelo entidad relación ![](https://ibb.co/xqpgXK5)
+.
