@@ -1,1 +1,1 @@
-# Modelo enridad relación ![MER ](https://ibb.co/mNyCFD5)
+# Modelo entidad relación ![](https://ibb.co/xqpgXK5)
