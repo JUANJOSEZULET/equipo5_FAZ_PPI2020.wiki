@@ -1,3 +1,4 @@
 # modelo entidad relacion 
 <br>
-[MER](https://ibb.co/mNyCFD5)
+
+# (https://ibb.co/mNyCFD5)
