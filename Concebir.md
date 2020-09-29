@@ -2,7 +2,7 @@
 
 # Diagrama de espina de pescado
 
-![diagrama de espina de pescado](https://i.imgur.com/z8oKgKX.png)
+https://ibb.co/mNyCFD5
 
 # Declaracion de la situación de problema 
 <p> Las votaciones al gobierno escolar en la institución educativa Francisco Antonio Zea a veces tienen pérdida al momento de consolidar los votos
