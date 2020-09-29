@@ -1,1 +1,1 @@
-#Modelo entidad relación![](https://ibb.co/mNyCFD5)
+[modelo identidad](https://ibb.co/mNyCFD5)
