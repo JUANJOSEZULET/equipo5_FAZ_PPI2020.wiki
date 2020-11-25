@@ -4,7 +4,7 @@
 
 https://ibb.co/mNyCFD5
 
-# Declaracion de la situación de problema 
+# Declaración de la situación de problema 
 <p> Las votaciones al gobierno escolar en la institución educativa Francisco Antonio Zea a veces tienen pérdida al momento de consolidar los votos
 y los estudiantes no están al tanto de lo que ocurre en la institución. El método existente para realizar los votos, produce a veces la pérdida de los mismos, tampoco existe plataforma alguna para mantener informados a los estudiantes de las noticias institucionales. Esto hace que los estudiantes demoren más del tiempo requerido en la jornada de votación y que los estudiantes estén muy poco actualizados sobre las novedades institucionales. </p>
 
@@ -13,11 +13,11 @@ y los estudiantes no están al tanto de lo que ocurre en la institución. El mé
 
 ### Administradores: <p> En esta fase podemos encontrar a los docentes que manejan el sistema de la votación en la institución, principalmente a los profesores de sociales y filosofía. </p> 
 
-### Competencia: <p>Plataforma master2000, nos diferencia que nos enfocamos en la institución educativa Francisco Antonino Zea                                                                                                                                                                                                                                                
+### Competencia: <p>Plataforma master2000, nos diferencia que nos enfocamos en la institución educativa Francisco Antonio Zea                                                                                                                                                                                                                                                
 ### Instituciones: <p>Francisco Antonio Zea</p>
 
 # Visión del producto 
-Es un proyecto para la institución Educativa Francisco Antonio Zea que tiene como requisito hacer el voto de los alumnos más facíl y permite acceder a las noticias de esta, se llama ZEAPP y es un aplicativo móvil que permitira realizar el voto escolar online mostrando resultados finales y los estudiantes podrán conocer las noticias de la institución educativa. A diferencia del Máster 2000 nuestro producto se enfocará en solo una institución.
+Es un proyecto para la institución Educativa Francisco Antonio Zea que tiene como requisito hacer el voto de los alumnos más fácil y permite acceder a las noticias de esta, se llama ZEAPP y es un aplicativo móvil que permitirá realizar el voto escolar online mostrando resultados finales y los estudiantes podrán conocer las noticias de la institución educativa. A diferencia del Máster 2000 nuestro producto se enfocará en solo una institución.
 
 # Tablero visión del producto
 <table>
