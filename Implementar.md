@@ -2,8 +2,7 @@
 (https://ibb.co/D477HRY)
 # Base de Datos
 ###  phpMyAdmin SQL Dump
- version 4.8.4
- https://www.phpmyadmin.net/
+ 
 
  Host: bwbbk8tyccggy5yxhwtu-mysql.services.clever-cloud.com:3306
  Generation Time: Nov 24, 2020 at 04:17 AM
