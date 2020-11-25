@@ -1,5 +1,5 @@
 # Modelo entidad relación 
-(https://imgur.com/tzl28mu)
+(https://ibb.co/mBg6YkN)
 # Base de Datos
 ###  phpMyAdmin SQL Dump
  
