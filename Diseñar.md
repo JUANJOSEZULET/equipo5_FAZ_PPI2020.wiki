@@ -11,7 +11,7 @@
 # 1. Especificar 5 historias de usuario.
  ### 1.    Como usuario deseo votar para ejercer mi derecho al voto.
  ### 2.  Como usuario deseo que la aplicación me permita ver o analizar la cantidad de votos realizados para llevar un porcentaje del ganador.
-### 3.  Como usuario deseo poder ver los candidatos para saber así cual escoger.
+### 3.  Como usuario deseo poder ver los candidatos para saber así cuál escoger.
  ### 4.  Como administrador deseo que el cliente pueda registrarse exitosamente para poder tener su identificación.
  ### 5.  Como usuario registrado deseo disponer de la sección de noticias institucionales.
 
